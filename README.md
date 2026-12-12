@@ -32,3 +32,17 @@ A stateful **LangGraph** multi-agent microservice + Streamlit audit console that
     pytest -v
     python demo_audit.py
     python -m streamlit run streamlit_app.py
+
+
+
+
+
+
+
+
+
+
+
+
+    <img width="1017" height="622" alt="pharmamlr2" src="https://github.com/user-attachments/assets/a0374de1-f211-4068-b151-19b6d609297d" />
+
