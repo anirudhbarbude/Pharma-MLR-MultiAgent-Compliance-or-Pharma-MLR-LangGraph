@@ -36,13 +36,10 @@ A stateful **LangGraph** multi-agent microservice + Streamlit audit console that
 
 
 
+<img width="1017" height="622" alt="pharmamlr2" src="https://github.com/user-attachments/assets/f1ac5fed-607d-4f77-9bf9-adfffebbc217" />
 
 
 
 
 
-
-
-
-    <img width="1017" height="622" alt="pharmamlr2" src="https://github.com/user-attachments/assets/a0374de1-f211-4068-b151-19b6d609297d" />
 
